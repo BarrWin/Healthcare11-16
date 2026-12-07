@@ -34,5 +34,3 @@ Only Drive files not seen before are downloaded (tracked by Drive file id). If a
 ## Schedule
 `cron(0 16 * * ? *)` = 11:00 AM Eastern Standard Time. Glue schedules are UTC and ignore daylight saving, so from March 8, 2027 change the `ScheduleCron` parameter to `cron(0 15 * * ? *)` to stay at 11:00 AM (and back to 16:00 in November).
 
-## Status
-Written but not yet run on AWS. The Spark jobs have not been executed anywhere yet, so expect a fix or two on the first real run.
