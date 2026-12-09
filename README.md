@@ -32,5 +32,5 @@ After that, merging to `main` deploys changes automatically and Glue runs daily.
 Only Drive files not seen before are downloaded (tracked by Drive file id). If a file is replaced in place under the same id, run the ingest job with `--FORCE_REFRESH true`. Google can throttle repeated link downloads; the job fails loudly and can be rerun later.
 
 ## Schedule
-`cron(0 16 * * ? *)` = 11:00 AM Eastern Standard Time. Glue schedules are UTC and ignore daylight saving, so from March 8, 2027 change the `ScheduleCron` parameter to `cron(0 15 * * ? *)` to stay at 11:00 AM (and back to 16:00 in November).
+`cron(0 16 * * ? *)` = 11:00 AM Eastern Standard Time.
 
